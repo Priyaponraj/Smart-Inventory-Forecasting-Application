@@ -1,0 +1,25 @@
+# pip install -r requirements.txt
+
+
+streamlit
+pandas
+numpy
+openpyxl
+xlrd
+plotly
+sqlalchemy
+pymysql
+python-dotenv
+sqlglot
+scikit-learn
+statsmodels
+scipy
+optuna
+reportlab
+pytest
+groq
+joblib
+sqlglot
+
+
+
